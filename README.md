@@ -19,11 +19,11 @@ The annualized figure is the historical monthly charges associated with churned 
 
 ### Churn overview
 
-![Power BI churn overview showing customer KPIs and churn by tenure, internet service, billing and payment method](assets/dashboard/churn-overview.png)
+![Power BI churn overview showing customer KPIs and churn by tenure, internet service, billing and payment method](churn-overview.png)
 
 ### Customer behaviour analysis
 
-![Power BI customer behaviour analysis showing churn by support, security, demographics and billing](assets/dashboard/customer-behaviour.png)
+![Power BI customer behaviour analysis showing churn by support, security, demographics and billing](customer-behaviour.png)
 
 ### Filtered dashboard examples
 
@@ -31,13 +31,13 @@ The annualized figure is the historical monthly charges associated with churned 
 
 The selected segment shows 2,128 customers, 1,162 churned customers and a 54.61% churn rate.
 
-![Filtered churn overview for month-to-month fiber optic customers](assets/dashboard/month-to-month-fiber.png)
+![Filtered churn overview for month-to-month fiber optic customers](month-to-month-fiber.png)
 
 **Two-year contract · DSL**
 
 The selected segment shows 628 customers, 12 churned customers and a 1.91% churn rate.
 
-![Filtered churn overview for two-year DSL customers](assets/dashboard/two-year-dsl.png)
+![Filtered churn overview for two-year DSL customers](two-year-dsl.png)
 
 These screenshots reflect the selected filters. The project-wide KPIs above use the full dataset.
 
